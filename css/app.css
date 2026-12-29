@@ -82,6 +82,7 @@ details.card summary { font-weight: 700; cursor: pointer; min-height: 32px; }
   display: block; width: 100%; text-align: left; margin: 12px 0; padding: 18px; border-radius: var(--radius);
   background: var(--panel); border: 1px solid var(--line); color: var(--text); font: inherit; cursor: pointer;
 }
+a.role-card { text-decoration: none; }
 .role-card b { display: block; font-size: 22px; margin-bottom: 4px; }
 .role-card span { color: var(--muted); }
 

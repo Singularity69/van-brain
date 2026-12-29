@@ -1,11 +1,13 @@
 // Offline cache so the van unit loads (and the leveller works) with no signal.
 // Bump VERSION on every release so phones pick up the new files.
-const VERSION = 'vb-2026-10-18-1';
+const VERSION = 'vb-2026-12-29-1';
 const FILES = [
   './',
   'index.html',
+  'camp.html',
   'manifest.webmanifest',
   'css/app.css',
+  'css/camp.css',
   'js/app.js',
   'js/store.js',
   'js/ui.js',
@@ -18,6 +20,9 @@ const FILES = [
   'js/link.js',
   'js/camera.js',
   'js/alarm.js',
+  'js/camp/camp.js',
+  'js/camp/drivers.js',
+  'js/camp/protocol.js',
   'vendor/peerjs.min.js',
   'icons/icon-180.png',
   'icons/icon-192.png',

@@ -36,6 +36,10 @@ function chooseRole() {
         <b>Cab display</b>
         <span>Your main phone. Shows the level and camera live, arms and disarms the alarm.</span>
       </button>
+      <a class="role-card" href="camp.html">
+        <b>Camp Power</b>
+        <span>Caravan, ute and BLUETTI batteries on one screen.</span>
+      </a>
       <p class="hint">Tip: add this page to the Home Screen first (Share &gt; Add to Home Screen), then open it from there. Settings are kept separately for Safari and the Home Screen app.</p>
     </main>
   </div>`);

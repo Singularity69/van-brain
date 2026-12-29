@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/level-math.test.mjs",
+    "test": "node tests/level-math.test.mjs && node tests/camp.test.mjs",
     "serve": "python -m http.server 8080"
   }
 }
