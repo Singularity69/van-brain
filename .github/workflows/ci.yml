@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Leveller maths tests
+      - name: Leveller maths and Camp Power tests
         run: npm test
   secrets:
     name: Secret scan (gitleaks)

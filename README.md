@@ -24,6 +24,21 @@ Live: https://singularity69.github.io/van-brain/ · Setup and test checklist: [H
 No secrets in the code. The ntfy topic, PIN (stored hashed), pairing code and optional TURN details are entered on
 each phone and kept in its `localStorage`.
 
+## Camp Power
+
+`camp.html` shows every camp battery on one screen: https://singularity69.github.io/van-brain/camp.html
+
+- iPhone Safari has no Web Bluetooth, so it has to be opened in the free Bluefy browser. Load it before losing signal:
+  the offline cache may not work in Bluefy.
+- **Read-only**: `js/camp/drivers.js` never writes a setting to a device.
+- **Ute battery monitor**: BM2, BM6 and BM7 types, model detected automatically.
+- **BLUETTI**: both register layouts, unencrypted Bluetooth only. Encrypted models are detected and say so.
+- **Projecta INTELLI-JAY**: no public protocol. Enter readings by hand, or use Capture to record what it sends so a
+  driver can be written.
+- Wi-Fi isn't used: an https page can't talk to plain http devices on a local network.
+- `camp.html?sim` fakes the devices on a desktop (`?sim=v1` older BLUETTI, `?sim=enc` encrypted BLUETTI).
+- Not yet tested on real devices.
+
 ## Develop
 
 ```bash
